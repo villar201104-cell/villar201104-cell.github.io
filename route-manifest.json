@@ -4,97 +4,97 @@
     "file": "index.html",
     "title": "Nahuel Villar | Industrial Design",
     "image": "/images/render-hero-iso-2.webp",
-    "sha256": "beddb733eb08de088b30124eb8039c922f4b7c3a47e6df338f4dc3fa525f33a9"
+    "sha256": "c7e23716833e20a82aaf551e895f7eb4d0d4f71076ebaef0ce40796c284f1e6e"
   },
   {
     "route": "/about/",
     "file": "about/index.html",
     "title": "About | Nahuel Villar",
     "image": "/images/photo.webp",
-    "sha256": "1ba9326f3bba9cb1fe4e843cde21a532e136c82c14eda167aeb85ae807102106"
+    "sha256": "f32283cbc6e466aa6f71f1b9c0c86aa5417c62e8277159e737436b1cf2641736"
   },
   {
     "route": "/contact/",
     "file": "contact/index.html",
     "title": "Contact | Nahuel Villar",
     "image": "/images/render-hero-iso-2.webp",
-    "sha256": "277144f1f94b3342edfc329afcf4504acafd2d12f43e2e734f4894beebfc007d"
+    "sha256": "00414dbab473f417419f0597780ed78481514e1d33a0fe994b580549949ebf5e"
   },
   {
     "route": "/sketches/",
     "file": "sketches/index.html",
     "title": "Sketches | Nahuel Villar",
     "image": "/images/sketch-2026-09-23.webp",
-    "sha256": "8aba44b2c206e53c9b4e74496fe346682767820952bd674ff3bd4ff50efe39e7"
+    "sha256": "6d8d5f3ee6cb0c1d93505bc3504e0b73ad38b8dd4c2adda31db57ccaa33e0017"
   },
   {
     "route": "/project/visor/",
     "file": "project/visor/index.html",
     "title": "Visor | Nahuel Villar",
-    "image": "/images/share/visor-2843138f46.jpg",
-    "sha256": "28543334dbfd17f85f3b17f7def53b2d83fba812f2dd915960ae897d6b31c846"
+    "image": "/images/share/visor-2843138f46.jpg?v=cover",
+    "sha256": "e8c993e4d87cd5ae625c81efc376127dfcbe8dce5ec019dd2e964c800806d143"
   },
   {
     "route": "/project/intent/",
     "file": "project/intent/index.html",
     "title": "Intent | Nahuel Villar",
-    "image": "/images/share/intent-57989eedbd.jpg",
-    "sha256": "bf8a1dd872c84eed89bc2f2c1a88fa753e627a7a16f607fa9ff4470da13d9427"
+    "image": "/images/share/intent-57989eedbd.jpg?v=cover",
+    "sha256": "272f7fccb50b39c96fe418e81d4de8d32f52f73d146d5740948e6f0958de0e11"
   },
   {
     "route": "/project/flujo/",
     "file": "project/flujo/index.html",
     "title": "Flujo | Nahuel Villar",
-    "image": "/images/share/flujo-b87231aef3.jpg",
-    "sha256": "561ce45ec404b983026db371f6a58ec7c411b4aef0b8ba3f3af6ef08484363e2"
+    "image": "/images/share/flujo-b87231aef3.jpg?v=cover",
+    "sha256": "769492bcfefba998de47d8f58e6ee75a2a9ae71fb06a294c9e69659274bd21c3"
   },
   {
     "route": "/project/incline/",
     "file": "project/incline/index.html",
     "title": "Incline | Nahuel Villar",
-    "image": "/images/share/incline-385c65dc00.jpg",
-    "sha256": "f266811654895ab8e968b0fdfd5a4db02cbda1f7356bc2a89f565065ae488639"
+    "image": "/images/share/incline-385c65dc00.jpg?v=cover",
+    "sha256": "eef03d076531c56f741a8a5d603f8813cd7c65ea2e51e4a385b9db6aad07644b"
   },
   {
     "route": "/project/core/",
     "file": "project/core/index.html",
     "title": "Core | Nahuel Villar",
-    "image": "/images/share/core-1ef6603765.jpg",
-    "sha256": "35af49da8eb830d53094b659378ff2ce584e7574dfd3ace3f6c041c6b3c6feb5"
+    "image": "/images/share/core-1ef6603765.jpg?v=cover",
+    "sha256": "f2cd06bd9dec343d819e549b46c4095a755c28844f926d6203d44e3b21124b1f"
   },
   {
     "route": "/project/pausa/",
     "file": "project/pausa/index.html",
     "title": "Pausa | Nahuel Villar",
-    "image": "/images/share/pausa-890a9e310a.jpg",
-    "sha256": "3677ee487d80b108ffbfc2944758210d6a2f7c59d7ad5ad18ed96b63e06ce70e"
+    "image": "/images/share/pausa-890a9e310a.jpg?v=cover",
+    "sha256": "16ad39c1573f7ebd02b32fadc17f24ac6f732b236928f6feb3710bc118aef570"
   },
   {
     "route": "/project/promix/",
     "file": "project/promix/index.html",
     "title": "Promix | Nahuel Villar",
-    "image": "/images/share/promix-b371661392.jpg",
-    "sha256": "1596e773c57c709106877a73d0d2081cfc9e1f912646dda3192d6c6315ed4bda"
+    "image": "/images/share/promix-b371661392.jpg?v=cover",
+    "sha256": "ebde71e47c0d601abf0b7126883f00fc38e9b3a99440fdaf28d683b790bff9e7"
   },
   {
     "route": "/project/intervalo/",
     "file": "project/intervalo/index.html",
     "title": "Intervalo | Nahuel Villar",
-    "image": "/images/share/intervalo-01f4b4b159.jpg",
-    "sha256": "3308808cb0beae8b75f0bbed5940f6f71a7d4dd1cc3b9d5cf690adf730b33ee9"
+    "image": "/images/share/intervalo-01f4b4b159.jpg?v=cover",
+    "sha256": "024c4c35c0fa1f4448f49d085d15316d94ffa95022e87ab781cfcc3d841dde67"
   },
   {
     "route": "/project/mantablast/",
     "file": "project/mantablast/index.html",
     "title": "Manta Blast | Nahuel Villar",
-    "image": "/images/share/mantablast-7efe5c2758.jpg",
-    "sha256": "0cd124ae106d8df8685855a3c62c5663a3885277b920fcd752a741d8d76e04fa"
+    "image": "/images/share/mantablast-7efe5c2758.jpg?v=cover",
+    "sha256": "efa221cf52e003808835c1772654f517fd83ea3893e3664397241733103d2ce0"
   },
   {
     "route": "/project/crown/",
     "file": "project/crown/index.html",
     "title": "Autonomous EVTOL Cargo Drone | Nahuel Villar",
-    "image": "/images/share/crown-71f6f493c3.jpg",
-    "sha256": "9341b29ca7056b70cda0459b91e1fa0cd3fb2c0a326f471eb0bc2705cbb935c7"
+    "image": "/images/share/crown-71f6f493c3.jpg?v=cover",
+    "sha256": "a2082ee1512b1680d1beb1b25ab8e79e3385301c1cb431c84599316d46cb6cdc"
   }
 ]
