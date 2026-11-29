@@ -20,10 +20,3 @@
 @media(max-width:800px){#projContent .intervalo-3d-block{--scene-gutter:20px}}
 
 @media(max-width:700px){#projContent .case-open-prototypes .case-prototype-intro{margin-inline:calc(var(--opening-gutter) - 24px)}}
-
-
-/* Crown project cover: original artwork, slight blur, sharp animated NV above. */
-.crown-entry .crown-card-surface{isolation:isolate;overflow:hidden;background:#333e46;border:0}
-.crown-entry .crown-card-surface::before{content:"";position:absolute;inset:-7px;z-index:-2;background:url('/images/crown-project-cover-flight-20261129.webp') center center/cover no-repeat;filter:blur(2.5px);pointer-events:none}
-.crown-entry .crown-card-surface::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(12,20,27,.14);pointer-events:none}
-.crown-entry .crown-card-surface .crown-nv-mark{position:relative;filter:invert(1);flex-shrink:0}

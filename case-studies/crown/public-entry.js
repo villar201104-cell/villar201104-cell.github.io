@@ -8,10 +8,6 @@
  };
  window.renderCrownEntry=()=>location.assign(window.crownProjectURL());
  function labels(){
-  for(const icon of document.querySelectorAll('.crown-card-surface>svg')){
-   const mark=document.createElement('img');
-   mark.src='/experiences/intervalo/nv-loader.svg';mark.className='crown-nv-mark';mark.alt='';mark.width=85;mark.height=54;icon.replaceWith(mark);
-  }
   document.querySelectorAll('.projects-grid .cml-num').forEach((el,i)=>el.textContent=String(i+1).padStart(2,'0'));
  }
  document.addEventListener('DOMContentLoaded',labels);
